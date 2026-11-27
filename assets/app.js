@@ -20,3 +20,26 @@ gh.innerHTML=`<div class="rp">${rs.slice(0,6).map(r=>`<a href="${r.html_url}" ta
 <div class="lang">${Object.entries(L).map(([k,v],i)=>`<i style="width:${v/tot*100}%;background:${C[i%C.length]}" title="${k}"></i>`).join('')}</div><div class="chips">${Object.keys(L).map(k=>`<span class="chip">${k}</span>`).join('')}</div>
 <p style="margin-top:16px"><img alt="Grafik kontribusi GitHub" loading="lazy" style="max-width:100%" src="https://ghchart.rshah.org/444e64/${U}"></p>`}).catch(()=>{gh.innerHTML='<p>Data GitHub tidak dapat dimuat saat ini. <a href="https://github.com/FAHMIWIRP">Buka profil GitHub</a>.</p>'})}
 window.lucide&&lucide.createIcons();
+
+// === GUEST TEACHER GALLERY SLIDER ===
+(function(){
+  const slides = document.querySelectorAll('.gt-slide');
+  const dots = document.querySelectorAll('.gt-dot');
+  const track = document.querySelector('.gt-slides');
+  if (!track || !slides.length) return;
+  let cur = 0;
+  function goTo(idx) {
+    slides[cur].classList.remove('active');
+    dots[cur].classList.remove('active');
+    cur = (idx + slides.length) % slides.length;
+    slides[cur].classList.add('active');
+    dots[cur].classList.add('active');
+    track.style.transform = 'translateX(-' + (cur * 100) + '%)';
+  }
+  document.getElementById('gt-prev')?.addEventListener('click', () => goTo(cur - 1));
+  document.getElementById('gt-next')?.addEventListener('click', () => goTo(cur + 1));
+  dots.forEach(d => d.addEventListener('click', () => goTo(+d.dataset.idx)));
+  // Auto-slide every 4s
+  setInterval(() => goTo(cur + 1), 4000);
+  window.lucide && lucide.createIcons();
+})();

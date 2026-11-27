@@ -42,3 +42,36 @@ footer{border-top:2px solid var(--line);padding:26px 0;font-size:.82rem;color:va
 .todo{border:2px dashed var(--line);padding:10px 14px;font-size:.85rem}
 @media(max-width:860px){.hg,.dg,.sh,.two{grid-template-columns:1fr}.tl,.sk,.pl,.now,#gh,.ct{margin-left:0}.sk,.now,.ct,.rp{grid-template-columns:1fr}.links{display:none;position:absolute;top:66px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:16px 22px;border-bottom:2px solid var(--line)}.links.open{display:flex}#menu{display:inline-flex}.pr{grid-template-columns:40px 1fr}.pr .ar{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* ===== GURU TAMU SECTION ===== */
+#guest-teacher{background:var(--bg2);border-block:2px solid var(--line)}
+.gt-wrapper{margin-left:182px}
+.gt-card{display:grid;grid-template-columns:360px 1fr;gap:40px;align-items:start}
+.gt-photo-wrap{position:relative;flex-shrink:0}
+.gt-photo{width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid var(--line);box-shadow:8px 8px 0 var(--acc);display:block}
+.gt-badge{position:absolute;left:-12px;bottom:24px;background:var(--ink);color:var(--bg);border:2px solid var(--line);padding:6px 14px;font:700 .78rem 'Space Grotesk';letter-spacing:.08em;display:flex;align-items:center;gap:6px}
+html.dark .gt-badge{background:var(--acc);color:#0d1730}
+.gt-info{display:flex;flex-direction:column;gap:16px}
+.gt-school{display:flex;align-items:center;gap:10px;font:700 1.25rem 'Space Grotesk'}
+.gt-loc{display:flex;align-items:center;gap:8px;font-size:.88rem;color:var(--ink-s)}
+.gt-desc{color:var(--ink-s);font-size:.95rem;line-height:1.75;border-left:3px solid var(--acc);padding-left:14px}
+.gt-highlights{display:flex;flex-direction:column;gap:14px;margin-top:4px;border:2px solid var(--line);background:var(--card);padding:18px;box-shadow:var(--sh)}
+.gt-hl{display:flex;align-items:flex-start;gap:12px}
+.gt-hl i[data-lucide]{width:1.2em;height:1.2em;flex-shrink:0;color:var(--acc);margin-top:2px}
+.gt-hl b{display:block;font:600 .78rem 'Space Grotesk';letter-spacing:.08em;text-transform:uppercase;color:var(--ink-s);margin-bottom:2px}
+.gt-hl span{font-size:.9rem}
+@media(max-width:860px){.gt-wrapper{margin-left:0}.gt-card{grid-template-columns:1fr}}
+
+/* ===== GALLERY SLIDER ===== */
+.gt-gallery{position:relative;overflow:hidden;border:2px solid var(--line);box-shadow:8px 8px 0 var(--acc)}
+.gt-slides{display:flex;transition:transform .4s ease}
+.gt-slide{min-width:100%;position:relative;flex-shrink:0}
+.gt-photo{width:100%;height:420px;object-fit:cover;display:block}
+.gt-slide-label{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.55);color:#fff;font:600 .78rem 'Space Grotesk';letter-spacing:.06em;padding:7px 12px;text-align:center}
+.gt-nav{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 0;background:var(--card);border-top:2px solid var(--line)}
+.gt-btn{background:none;border:2px solid var(--line);width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);transition:background .15s}
+.gt-btn:hover{background:var(--ink);color:var(--bg)}
+.gt-dots{display:flex;gap:7px}
+.gt-dot{width:10px;height:10px;border-radius:50%;border:2px solid var(--line);background:transparent;cursor:pointer;transition:background .2s}
+.gt-dot.active{background:var(--acc);border-color:var(--acc)}
+@media(max-width:860px){.gt-photo{height:260px}}
