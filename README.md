@@ -1,56 +1,42 @@
-# Fahmi Portfolio
+# Portofolio Fahmi
 
-Personal portfolio website showcasing my projects, skills, and experience as a web developer and SA-MP (Pawn) developer.
+Situs portofolio statis: https://www.fahmiwirp.my.id
 
-## 🚀 About Me
-Hi, I'm Fahmi — a 17-year-old student from SMK Negeri 1 Tanjung Morawa.  
-I have around 3 years of experience in Pawn scripting for SA-MP and a strong foundation in modern web development.
+Web developer dan Pawn (SA-MP / Open.MP) developer. Dibangun dengan HTML, CSS, dan JavaScript biasa, tanpa dependensi CDN.
 
-I build systems that are not only functional, but also clean and visually appealing.
+## Struktur
 
-## 🛠️ Tech Stack
-- HTML, CSS, JavaScript
-- PHP & MySQL
-- Tailwind CSS
-- XAMPP
-- Git
-- Pawn (SA-MP)
+| Path | Isi |
+|---|---|
+| `index.html` | Halaman utama (diedit manual) |
+| `projects.json` | Data semua proyek (sumber tunggal) |
+| `build.py` | Membuat ulang halaman proyek, `404.html`, `sitemap.xml`, dan daftar proyek di `index.html` |
+| `assets/style.css`, `assets/app.js` | Gaya dan skrip |
+| `assets/icons.svg` | Sprite ikon |
+| `assets/fonts/` | Font DM Sans dan Space Grotesk (self-host, lisensi OFL) |
 
-## 📂 Projects
+## Menambah atau mengubah proyek
 
-### 🔹 Potensi Karya Mandiri FinanceHub
-A digital financial platform for managing company finances, including dashboards, financial reports, debt tracking, and multi-user collaboration.
+1. Edit `projects.json`. Isi `challenge`, `solution`, `result` bila sudah ada; bagian yang kosong otomatis disembunyikan.
+2. Letakkan screenshot di `projects/<slug>/` (disarankan WebP, lebar maksimal 1200 px) lalu daftarkan di `screenshots` beserta `alt`.
+3. Set `indexable` ke `true` bila halaman sudah berisi cukup detail.
+4. Jalankan `python build.py` (opsional: `pip install pillow` agar ukuran gambar terisi otomatis).
 
-**Tech:** HTML, Tailwind CSS, PHP, JavaScript  
-🌐 https://potensikaryamandiri.id
+## Menjalankan lokal
 
----
+```
+python -m http.server 8000
+```
 
-### 🔹 BUMKRAF MEDAN
-A web-based marketplace platform supporting UMKM and the creative economy in Medan.
+Buka http://localhost:8000. Tidak ada langkah instalasi lain.
 
-**Tech:** HTML, Tailwind CSS, PHP, JavaScript  
-🌐 https://bumkrafmedan.com
+## Catatan
 
-## 📊 Stats
-- 3+ Years Coding Experience
-- 2 Live Projects
-- 5+ Technologies Mastered
+- Technical Notes disembunyikan sampai ada tulisan; petunjuk mengaktifkannya ada di komentar HTML pada `index.html`.
+- `yareu.jpeg` dan `logofahmi.png` dipertahankan agar tautan lama tidak rusak, tetapi tidak lagi dipakai oleh halaman.
+- Perbarui `site_updated` di `projects.json` setiap kali isi halaman utama berubah.
 
-## 📬 Contact
-- GitHub: https://github.com/fahmiwirp
-- Email: [email protected]
-- WhatsApp: Available via website
+## Kontak
 
-## 🌐 Live Demo
-👉 https://bumkrafmedan.com
-👉 https://potensikaryamandiri.id
-
----
-
-## 💡 Notes
-This portfolio is continuously updated as I learn and build new projects.
-
----
-
-© 2026 Fahmi. All rights reserved.
+- GitHub: https://github.com/FAHMIWIRP
+- Email: fahmiwirp@gmail.com
